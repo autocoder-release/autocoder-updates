@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.2.0",
-  "download_url": "https://github.com/autocoder-release/autocoder-updates/releases/download/v1.0.8/Autocoder.exe",
-  "release_notes": "added voice credits for live interviews",
+  "latest_version": "1.3.0",
+  "download_url": "https://github.com/autocoder-release/autocoder-updates/releases/download/v1.3.0/Autocoder.exe",
+  "release_notes": "security and bug fix",
   "mandatory": false,
-  "file_size_mb": 55.18
+  "file_size_mb": 38
 }
 
